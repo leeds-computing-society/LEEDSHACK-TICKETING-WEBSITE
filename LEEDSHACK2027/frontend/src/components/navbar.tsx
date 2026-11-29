@@ -375,7 +375,7 @@ function Navbar() {
 
           {/* Navigation */}
           <div
-            className="collapse navbar-collapse"
+            className="collapse navbar-collapse justify-content-center"
             id="navbarNav"
           >
             <ul className="navbar-nav ms-auto gap-lg-1">
